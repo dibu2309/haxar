@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi primera página</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; line-height: 1.6; }
+    header { padding: 2rem; text-align: center; }
+    .hero { padding: 4rem 2rem; text-align: center; }
+    .btn { display: inline-block; padding: .75rem 1rem; border: 1px solid #ccc; border-radius: .75rem; text-decoration: none; }
+    footer { padding: 2rem; text-align: center; font-size: .9rem; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hola, mundo 👋</h1>
+    <nav>
+      <a class="btn" href="#sobre-mi">Sobre mí</a>
+      <a class="btn" href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre-mi" class="hero">
+      <h2>Sobre mí</h2>
+      <p>Esta es mi primera página web. ¡Estoy probando HTML + CSS + un toque de JS!</p>
+      <button class="btn" id="holaBtn">Haz clic</button>
+    </section>
+  </main>
+
+  <footer>© 2025 Mi sitio</footer>
+
+  <script>
+    document.getElementById('holaBtn').addEventListener('click', () => {
+      alert('¡Funciona! 🎉');
+    });
+  </script>
+</body>
+</html>
